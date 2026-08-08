@@ -1,16 +1,40 @@
-## Hi there 👋
+# Elena Plaxienco
 
-<!--
-**CreateWorldAgain/CreateWorldAgain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software & Integration Engineer
 
-Here are some ideas to get you started:
+I build software at the intersection of backend systems,
+hardware integration and real-world workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+8+ years working with C#/.NET, SQL, APIs, desktop,
+mobile and embedded systems.
+
+Currently exploring AI-assisted engineering,
+local LLM workflows and intelligent device integration.
+
+## Core Stack
+
+C# / .NET · SQL Server · REST APIs · WPF  
+Kotlin / Android · Node.js / TypeScript  
+Docker · Linux · Raspberry Pi  
+LLMs · Ollama · Whisper · ONNX
+
+## Featured Engineering Work
+
+### Serial Number Database
+.NET Core + SQL Server production application managing ~180K records.
+
+### Android Direct Photo Printing
+Android / USB / printer protocol / image-processing prototype.
+
+### AI Voice POS Assistant
+Voice → LLM tool calling → structured receipt → ESC/POS printer.
+
+### NoteNest
+Kotlin + Node.js + LLM-powered personal knowledge application.
+
+## Portfolio
+
+🌐 View my full engineering portfolio
+
+## Contact
+
