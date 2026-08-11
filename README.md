@@ -35,6 +35,7 @@ Kotlin + Node.js + LLM-powered personal knowledge application.
 ## Portfolio
 
 🌐 View my full engineering portfolio
+https://createworldagain.github.io/portfolio/
 
 ## Contact
 elena.plaxienco@gmail.com
